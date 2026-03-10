@@ -4,6 +4,7 @@ import path from 'path'
 
 export default defineConfig({
   plugins: [react()],
+  base: '/FastFoodMakhosi/',
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
